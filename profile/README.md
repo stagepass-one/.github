@@ -7,7 +7,7 @@
   </a>
 </p>
 
-<h3 align="center">Develop locally. Preview globally. Keep Webflow happy.</h3>
+<h3 align="center">Develop locally. Preview globally. Ship with confidence.</h3>
 
 <p align="center">
   Local development for live Webflow sites. Write TypeScript or SCSS in your own editor and see it on your real Webflow URL without publishing. Everyone else keeps getting production.
